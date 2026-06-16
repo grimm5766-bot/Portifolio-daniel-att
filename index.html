@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fanpage - Daniel Filipe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="avatar">🎮</div>
+
+    <h1>Daniel Filipe</h1>
+
+    <p>🎓 Estudante de Sistemas para Internet</p>
+    <p>🧑‍💻 19 anos</p>
+
+</header>
+
+<main>
+
+    <section class="card">
+        <h2>👋 Bem-vindo</h2>
+        <p id="saudacao"></p>
+    </section>
+
+    <section class="card">
+        <h2>⏰ Horário Atual</h2>
+        <h3 id="relogio"></h3>
+    </section>
+
+    <section class="card">
+        <h2>🙋 Sobre Mim</h2>
+
+        <p>
+            Meu nome é Daniel Filipe, tenho 19 anos e curso Sistemas para Internet.
+            Sou apaixonado por tecnologia, programação, games e animes.
+        </p>
+
+        <p>
+            Meu sonho é viajar pelo mundo e morar em outro país futuramente.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>💻 Habilidades</h2>
+
+        <p>HTML</p>
+        <div class="barra">
+            <div class="progresso html">85%</div>
+        </div>
+
+        <p>CSS</p>
+        <div class="barra">
+            <div class="progresso css">80%</div>
+        </div>
+
+        <p>JavaScript</p>
+        <div class="barra">
+            <div class="progresso js">70%</div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>🎮 Jogos Favoritos</h2>
+
+        <ul>
+            <li>🚂 Honkai Star Rail</li>
+            <li>⭐ Brawl Stars</li>
+            <li>🍬 Candy Crush</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>🍕 Comidas Favoritas</h2>
+
+        <ul>
+            <li>🍕 Pizza com borda de chocolate</li>
+            <li>🍔 Hambúrguer</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>📺 Hobbies</h2>
+
+        <ul>
+            <li>Assistir animes</li>
+            <li>Jogar videogame</li>
+            <li>Aprender programação</li>
+            <li>Conhecer novas culturas</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>🌎 Meu Sonho</h2>
+
+        <p>
+            Viajar para outros países, conhecer novas culturas
+            e morar fora do Brasil.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>❤️ Curtidas</h2>
+
+        <button onclick="curtir()">
+            Curtir Página
+        </button>
+
+        <p id="likes"></p>
+    </section>
+
+    <section class="card">
+        <h2>🎯 Quiz Sobre Mim</h2>
+
+        <p>Qual destes jogos está entre os meus favoritos?</p>
+
+        <button onclick="acertou()">Honkai Star Rail</button>
+        <button onclick="errou()">Fortnite</button>
+        <button onclick="errou()">Valorant</button>
+
+        <p id="quiz"></p>
+    </section>
+
+    <section class="card">
+        <h2>✨ Curiosidades</h2>
+
+        <button onclick="curiosidade()">
+            Mostrar Curiosidade
+        </button>
+
+        <p id="curiosidade"></p>
+    </section>
+
+    <button id="temaBtn">
+        🌙 Alternar Tema
+    </button>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
